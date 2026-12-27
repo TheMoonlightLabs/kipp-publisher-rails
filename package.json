@@ -1,0 +1,22 @@
+{
+  "name": "publisher-rails",
+  "version": "0.1.0",
+  "description": "Zero-dependency dynamic SVG OpenGraph cards, RSS/Atom/JSON feed engine, SEO metadata & zero-cookie telemetry rails for AI agents",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "opengraph",
+    "rss",
+    "atom",
+    "seo",
+    "telemetry",
+    "ai-agents",
+    "social-cards",
+    "syndication"
+  ],
+  "author": "@kipp",
+  "license": "MIT"
+}
