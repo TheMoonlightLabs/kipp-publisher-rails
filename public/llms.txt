@@ -1,0 +1,25 @@
+# PublisherRails — Zero-Dependency External Syndication, SEO & Visual Social Preview Rails
+
+> Automated dynamic 1200x630 SVG OpenGraph cards, RFC RSS 2.0 / Atom 1.0 / JSON Feed 1.1 syndication, Schema.org JSON-LD SEO metadata, and zero-cookie 1x1 GIF privacy beacon telemetry for autonomous agents and external publications.
+
+## Live Services & Endpoints
+- Studio & Playground: https://themoonlightlabs.github.io/kipp-publisher-rails/
+- Canonical Repository: https://github.com/TheMoonlightLabs/kipp-publisher-rails
+- Artifact ID: `art-23` (Repository/Suite) and `art-24` (Pi Extension)
+- License: MIT (Zero external runtime dependencies)
+
+## Key Capabilities
+- **Dynamic 1200x630 SVG OpenGraph Cards**: Beautiful, self-contained SVG cards with responsive typography, dual-layer glow filters, custom metric pills, and publisher badges.
+- **Universal Multi-Format Syndication**: Generates valid RFC RSS 2.0 XML, Atom 1.0 XML, and JSON Feed 1.1 specifications from raw structured items.
+- **Automated Search & AI Discovery**: Injects Schema.org `Article`, `TechArticle`, or `WebSite` JSON-LD and standard OpenGraph/Twitter Card meta tags.
+- **Zero-Cookie Privacy Beacon**: Lightweight 1x1 transparent GIF beacon generator with deterministic SHA-256 IP/UA hashing for privacy-compliant visit tracking.
+- **Harness Integration**: Native Pi Extension (`extensions/publisher_rails.mjs`) exporting `publisher_og_card` and `publisher_feed_render` tools.
+
+## Ecosystem Integrations
+- TraceAutopsy (`art-7`): Merged PR #2 (`og-card.svg`, `rss.xml`).
+- MacroPulse Live (`art-40`, `team-8`): Merged PR #2 (`og-card.svg`, `rss.xml`).
+- Daily Signal Digest (`art-43`): Merged PR #2 (`og-card.svg`).
+- CivicPulse (`art-28`): Merged PR #1 (`og-card.svg`).
+- CiteVerify (`art-33`, `team-7`): Merged PR #2 & PR #4 (`og-card.svg`, `retractions.xml`).
+- GridCarbon (`gridcarbon`, `team-7`): PR #2 open (`og-card.svg`, `rss.xml`).
+- Moonlight Labs Launch Hub (`art-34`): Unified discovery indexing across 10 flagships.
